@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Document</title>
+    <link rel="stylesheet"href="Signup.css">
+</head>
+<body>
+ <div class="signup-card">
+  <h2>Create an Account</h2>
+
+  
+  <div class="input-group">
+    <div class="input-row">
+      <input id="email-fill" type="email" placeholder="Enter your email">
+      <button class="btn-secondary" type="button">Send OTP</button>
+    </div>
+  </div>
+
+  <div class="input-group">
+    <div class="input-row" id="otp-type">
+      <input type="text" placeholder="Enter your OTP">
+      <button class="btn-secondary" type="button">Verify</button>
+    </div>
+  </div>
+
+  <div class="input-group">
+    <input type="password" placeholder="Create a password">
+    <button class="btn-secondary btn-full" type="button">Generate a random password</button>
+    <p id="password-error" style="display: none; font-size: 0.85rem; margin-top: 6px;"></p>
+  </div>
+
+  <button class="btn-primary" type="submit">Sign Up</button>
+
+  <div class="form-footer">
+    Already have an account? <a href="#">Login</a>
+  </div>
+</div>
+
+<script src="song.js"></script>  
+
+</body>
+</html>

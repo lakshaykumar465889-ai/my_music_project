@@ -1,0 +1,178 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #121212; 
+  color: #ffffff;
+  padding-bottom: 90px;
+  min-height: 100vh;
+}
+
+.hero-header {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  background: linear-gradient(180deg, #282828 0%, #121212 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+}
+
+/* Background image overlay if you use an <img> or background div */
+.hero-banner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('pic.jpg');
+  background-size: cover;
+  background-position: center;
+  opacity: 1;
+  z-index: 1;
+}
+
+.header-controls {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+/* Search Bar Styling */
+#search-input {
+  width: 100%;
+  max-width: 400px;
+  padding: 12px 20px;
+  border-radius: 50px;
+  border: none;
+  background-color: #242424;
+  color: #fff;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+#search-input:focus {
+  background-color: #2a2a2a;
+  box-shadow: 0 0 0 2px #1db954; 
+}
+
+/* Round Settings Icon Button */
+.settings-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: none;
+  background-color: #242424;
+  color: #fff;
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.settings-btn:hover {
+  background-color: #333333;
+  transform: scale(1.05);
+}
+main {
+  padding: 20px;
+}
+
+main h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+/* Responsive Grid for Song Thumbnails */
+.song-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+.song-grid {
+  display: grid;
+  
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 15px;
+}
+
+.song-card {
+  background-color: #181818;
+  padding: 10px; /* Reduced padding from 15px to 10px */
+  border-radius: 6px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  cursor: pointer;
+  position: relative;
+}
+
+.song-card:hover {
+  background-color: #282828;
+  transform: translateY(-3px);
+}
+
+.song-thumbnail {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 4px;
+  background-color: #333;
+  margin-bottom: 8px;
+}
+
+.song-info .song-title {
+  font-size: 0.85rem; 
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 2px;
+}
+
+.song-info .artist-name {
+  font-size: 0.75rem;
+  color: #b3b3b3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+.player-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 75px;
+  background-color: #181818;
+  border-top: 1px solid #282828;
+  display: none; 
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+  z-index: 100;
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.5);
+}
+
+/* Active class added by JS when a song is clicked */
+.player-bar.active {
+  display: flex; /* Displays player bar when active */
+}
+
+.player-bar audio {
+  width: 100%;
+  max-width: 500px;
+}

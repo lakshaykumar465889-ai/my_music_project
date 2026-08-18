@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music Dashboard</title>
+  <link rel="stylesheet" href="Songs.css">
+  <script src="Song.js" defer></script>
+</head>
+<body>
+  <header class="hero-header">
+    <!-- Hero/Banner background image container -->
+    <div class="hero-banner" id="herosection"></div>
+
+    <div class="header-controls">
+      <input type="search" id="search-input" placeholder="Search songs, artists..." />
+      
+      <!-- Settings Button -->
+      <button class="settings-btn" aria-label="Settings">⚙️</button>
+    </div>
+  </header>
+  <main>
+    <h2>Recommended Songs</h2>
+    <section class="song-grid" id="song-list">
+
+    </section>
+  </main>
+  <footer class="player-bar">
+    <audio id="audio-player" controls>
+      Your browser does not support the audio element.
+    </audio>
+  </footer>
+
+</body>
+</html>
